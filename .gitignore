@@ -1,0 +1,13 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.db
+backend/.env
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
